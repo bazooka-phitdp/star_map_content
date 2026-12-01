@@ -1,0 +1,1379 @@
+{
+  "version": 1,
+  "news": [
+    {
+      "id": "OrionReturns",
+      "date": "2026-11-16T19:00:00Z",
+      "headerImage": "news/images/OrionReturns.jpg",
+      "previewImage": "news/images/OrionReturns.jpg",
+      "imageCredit": "NASA/JPL-Caltech (Spitzer/Hubble)",
+      "title": "Orion the Hunter Returns to the Winter Sky",
+      "subtitle": "The sky's most recognisable figure climbs back into the evening, bringing the brightest winter stars with it.",
+      "briefSubtitle": "Winter's signpost is back",
+      "category": "IN THE SKY",
+      "articleFile": "news/articles/OrionReturns.md"
+    },
+    {
+      "id": "JupiterGiant",
+      "date": "2026-11-15T20:00:00Z",
+      "headerImage": "news/images/JupiterGiant.jpg",
+      "previewImage": "news/images/JupiterGiant.jpg",
+      "imageCredit": "NASA/JPL/Space Science Institute (Cassini)",
+      "title": "Jupiter, King of the Planets and Its Moons",
+      "subtitle": "The largest world in the Solar System is a brilliant beacon tonight, and even binoculars reveal its four great moons.",
+      "briefSubtitle": "The giant on show",
+      "category": "PLANETS",
+      "articleFile": "news/articles/JupiterGiant.md"
+    },
+    {
+      "id": "SaturnRings",
+      "date": "2026-11-14T20:30:00Z",
+      "headerImage": "news/images/SaturnRings.jpg",
+      "previewImage": "news/images/SaturnRings.jpg",
+      "imageCredit": "NASA/JPL/Space Science Institute (Cassini)",
+      "title": "Saturn and Its Glorious System of Rings",
+      "subtitle": "No sight through a telescope surprises first-time observers more than the ringed planet. Here is how to catch it.",
+      "briefSubtitle": "Rings on show tonight",
+      "category": "PLANETS",
+      "articleFile": "news/articles/SaturnRings.md"
+    },
+    {
+      "id": "FullMoonGuide",
+      "date": "2026-11-13T18:30:00Z",
+      "headerImage": "news/images/FullMoonGuide.jpg",
+      "previewImage": "news/images/FullMoonGuide.jpg",
+      "imageCredit": "NASA/Kennedy Space Center",
+      "title": "Getting to Know the Full Moon and Its Phases",
+      "subtitle": "Our nearest neighbour is a world of seas, craters and mountains — and you can tour it tonight with nothing but your eyes.",
+      "briefSubtitle": "A tour of the Moon",
+      "category": "THE MOON",
+      "articleFile": "news/articles/FullMoonGuide.md"
+    },
+    {
+      "id": "AndromedaM31",
+      "date": "2026-11-12T21:00:00Z",
+      "headerImage": "news/images/AndromedaM31.jpg",
+      "previewImage": "news/images/AndromedaM31.jpg",
+      "imageCredit": "NASA/JPL-Caltech (GALEX)",
+      "title": "Find the Andromeda Galaxy with Your Eyes",
+      "subtitle": "The most distant object visible to the unaided eye is a whole galaxy of a trillion stars — and you can find it from a dark sky.",
+      "briefSubtitle": "The farthest thing you can see",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/AndromedaM31.md"
+    },
+    {
+      "id": "PleiadesCluster",
+      "date": "2026-11-11T20:00:00Z",
+      "headerImage": "news/images/PleiadesCluster.jpg",
+      "previewImage": "news/images/PleiadesCluster.jpg",
+      "imageCredit": "NASA/JPL-Caltech (Spitzer)",
+      "title": "The Pleiades: The Seven Sisters Star Cluster",
+      "subtitle": "A tight knot of blue-white stars that has been watched and named by cultures all over the world for thousands of years.",
+      "briefSubtitle": "The Seven Sisters",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/PleiadesCluster.md"
+    },
+    {
+      "id": "MarsRedPlanet",
+      "date": "2026-11-10T21:30:00Z",
+      "headerImage": "news/images/MarsRedPlanet.jpg",
+      "previewImage": "news/images/MarsRedPlanet.jpg",
+      "imageCredit": "NASA/Hubble (STScI)",
+      "title": "Mars, the Red Planet and Future Frontier",
+      "subtitle": "Why does Mars glow that unmistakable amber colour, and what can you actually see on our neighbouring world?",
+      "briefSubtitle": "The red world",
+      "category": "PLANETS",
+      "articleFile": "news/articles/MarsRedPlanet.md"
+    },
+    {
+      "id": "SummerTriangle",
+      "date": "2026-11-09T19:30:00Z",
+      "headerImage": "news/images/SummerTriangle.jpg",
+      "previewImage": "news/images/SummerTriangle.jpg",
+      "imageCredit": "NASA (ISS)",
+      "title": "The Summer Triangle and Its Three Bright Stars",
+      "subtitle": "Three brilliant stars from three different constellations form a giant triangle that guides you across the sky.",
+      "briefSubtitle": "Summer's great guidepost",
+      "category": "IN THE SKY",
+      "articleFile": "news/articles/SummerTriangle.md"
+    },
+    {
+      "id": "VenusEveningStar",
+      "date": "2026-11-08T18:00:00Z",
+      "headerImage": "news/images/VenusEveningStar.jpg",
+      "previewImage": "news/images/VenusEveningStar.jpg",
+      "imageCredit": "NASA/JPL (Magellan radar)",
+      "title": "Venus, the Brilliant Evening and Morning Star",
+      "subtitle": "The brightest point of light in the whole sky after the Moon — and a world as hot as a furnace beneath its clouds.",
+      "briefSubtitle": "The dazzling evening star",
+      "category": "PLANETS",
+      "articleFile": "news/articles/VenusEveningStar.md"
+    },
+    {
+      "id": "MercurySwift",
+      "date": "2026-11-07T05:30:00Z",
+      "headerImage": "news/images/MercurySwift.jpg",
+      "previewImage": "news/images/MercurySwift.jpg",
+      "imageCredit": "NASA/JHUAPL/Carnegie (MESSENGER)",
+      "title": "Mercury, the Swift and Elusive Inner Planet",
+      "subtitle": "The smallest planet never strays far from the Sun, which makes catching it a rewarding challenge for any stargazer.",
+      "briefSubtitle": "A fleeting dawn target",
+      "category": "PLANETS",
+      "articleFile": "news/articles/MercurySwift.md"
+    },
+    {
+      "id": "UranusIceGiant",
+      "date": "2026-11-06T22:00:00Z",
+      "headerImage": "news/images/UranusIceGiant.jpg",
+      "previewImage": "news/images/UranusIceGiant.jpg",
+      "imageCredit": "NASA/JPL-Caltech (Voyager 2)",
+      "title": "Uranus, the Tilted Ice Giant on Its Side",
+      "subtitle": "A pale blue-green world that rolls around the Sun on its side — and the first planet ever discovered with a telescope.",
+      "briefSubtitle": "The planet on its side",
+      "category": "PLANETS",
+      "articleFile": "news/articles/UranusIceGiant.md"
+    },
+    {
+      "id": "NeptuneWindy",
+      "date": "2026-11-05T22:30:00Z",
+      "headerImage": "news/images/NeptuneWindy.jpg",
+      "previewImage": "news/images/NeptuneWindy.jpg",
+      "imageCredit": "NASA/JPL (Voyager 2)",
+      "title": "Neptune, the Windiest World in the Solar System",
+      "subtitle": "The most distant major planet is a deep-blue giant whipped by the fastest winds in the Solar System.",
+      "briefSubtitle": "The far blue giant",
+      "category": "PLANETS",
+      "articleFile": "news/articles/NeptuneWindy.md"
+    },
+    {
+      "id": "TheSunOurStar",
+      "date": "2026-11-04T12:00:00Z",
+      "headerImage": "news/images/TheSunOurStar.jpg",
+      "previewImage": "news/images/TheSunOurStar.jpg",
+      "imageCredit": "NASA/SDO",
+      "title": "The Sun, Our Own Star and Nearest Neighbor",
+      "subtitle": "The nearest star to Earth is an ordinary yellow dwarf — and the engine that powers almost all life on our planet.",
+      "briefSubtitle": "Never look directly!",
+      "category": "THE SUN",
+      "articleFile": "news/articles/TheSunOurStar.md"
+    },
+    {
+      "id": "RingNebulaM57",
+      "date": "2026-11-03T21:00:00Z",
+      "headerImage": "news/images/RingNebulaM57.jpg",
+      "previewImage": "news/images/RingNebulaM57.jpg",
+      "imageCredit": "NASA/ESA/Hubble",
+      "title": "The Ring Nebula: A Dying Star's Halo",
+      "subtitle": "A perfect smoke-ring of glowing gas, puffed off by a star much like our Sun as it reached the end of its life.",
+      "briefSubtitle": "A star's final breath",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/RingNebulaM57.md"
+    },
+    {
+      "id": "WhirlpoolM51",
+      "date": "2026-11-02T21:30:00Z",
+      "headerImage": "news/images/WhirlpoolM51.jpg",
+      "previewImage": "news/images/WhirlpoolM51.jpg",
+      "imageCredit": "NASA/ESA/Hubble",
+      "title": "The Whirlpool Galaxy and Its Spiral Arms",
+      "subtitle": "A textbook spiral galaxy caught in the act of swallowing a smaller companion — a cosmic collision frozen in time.",
+      "briefSubtitle": "A spiral in collision",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/WhirlpoolM51.md"
+    },
+    {
+      "id": "CrabNebulaM1",
+      "date": "2026-11-01T22:00:00Z",
+      "headerImage": "news/images/CrabNebulaM1.jpg",
+      "previewImage": "news/images/CrabNebulaM1.jpg",
+      "imageCredit": "NASA/ESA/Hubble",
+      "title": "The Crab Nebula: Wreck of a Supernova",
+      "subtitle": "The shattered remains of a star that exploded in the year 1054 — an event so bright it was seen in daylight.",
+      "briefSubtitle": "A star that exploded",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/CrabNebulaM1.md"
+    },
+    {
+      "id": "LagoonNebulaM8",
+      "date": "2026-10-31T21:00:00Z",
+      "headerImage": "news/images/LagoonNebulaM8.jpg",
+      "previewImage": "news/images/LagoonNebulaM8.jpg",
+      "imageCredit": "NASA/ESA/Hubble",
+      "title": "The Lagoon Nebula: A Stellar Nursery",
+      "subtitle": "One of the few star-forming nebulae bright enough to glimpse with the naked eye, glowing in the heart of the Milky Way.",
+      "briefSubtitle": "Where stars are born",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/LagoonNebulaM8.md"
+    },
+    {
+      "id": "HerculesClusterM13",
+      "date": "2026-10-30T22:00:00Z",
+      "headerImage": "news/images/HerculesClusterM13.jpg",
+      "previewImage": "news/images/HerculesClusterM13.jpg",
+      "imageCredit": "NASA/ESA/Hubble",
+      "title": "The Great Hercules Globular Star Cluster",
+      "subtitle": "Hundreds of thousands of ancient stars packed into a glittering ball — the finest globular cluster of the northern sky.",
+      "briefSubtitle": "Half a million suns",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/HerculesClusterM13.md"
+    },
+    {
+      "id": "PillarsM16",
+      "date": "2026-10-29T22:30:00Z",
+      "headerImage": "news/images/PillarsM16.jpg",
+      "previewImage": "news/images/PillarsM16.jpg",
+      "imageCredit": "NASA/ESA/Hubble",
+      "title": "The Eagle Nebula and the Pillars of Creation",
+      "subtitle": "Towering columns of gas and dust, light-years tall, where new stars are being sculpted — one of astronomy's most iconic sights.",
+      "briefSubtitle": "Towers where stars form",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/PillarsM16.md"
+    },
+    {
+      "id": "SombreroM104",
+      "date": "2026-10-28T22:00:00Z",
+      "headerImage": "news/images/SombreroM104.jpg",
+      "previewImage": "news/images/SombreroM104.jpg",
+      "imageCredit": "NASA/ESA/Hubble",
+      "title": "The Sombrero Galaxy and Its Dark Dust Lane",
+      "subtitle": "A galaxy seen almost edge-on, its glowing core wrapped in a dark band of dust like the brim of a wide hat.",
+      "briefSubtitle": "A galaxy in a hat",
+      "category": "DEEP SKY",
+      "articleFile": "news/articles/SombreroM104.md"
+    }
+  ],
+  "tours": [
+    {
+      "id": "messier_objects",
+      "title": "The Messier Objects",
+      "category": "dso",
+      "authors": "Star Map Atlas",
+      "license": "CC BY 4.0 (Original guide text); Cover imagery NASA Public Domain",
+      "references": "Charles Messier (1774-1784); OpenNGC (CC BY-SA 4.0)",
+      "description": "Explore iconic galaxies, nebulae, and star clusters from Charles Messier's classic deep-sky catalog.",
+      "summary": "Eighteenth-century comet hunter Charles Messier cataloged 110 fuzzy deep-sky objects so observers would not mistake them for comets. Today his list showcases the finest nebulae, star clusters, and galaxies visible in binoculars and small telescopes.",
+      "init_state": {
+        "time": "2026-03-23 20:00+00",
+        "location": [
+          28.466667,
+          -16.25,
+          0.0
+        ],
+        "fov": 90,
+        "properties": {
+          "dsos.visible": false
+        }
+      },
+      "preview_state": {
+        "target_is_locked": true,
+        "time": "2026-03-23 20:30+00",
+        "animations": {
+          "target": 2,
+          "time": 2
+        },
+        "fov": 1.6,
+        "flags": {
+          "CON western And": [
+            "SHOW",
+            "SHOW_LABEL"
+          ]
+        }
+      },
+      "cards": [
+        {
+          "title": "M 31",
+          "subtitle": "Andromeda Galaxy",
+          "target": "M 31",
+          "target_is_locked": true,
+          "time": "2026-03-23 20:30+00",
+          "fov": 2.5,
+          "flags": {
+            "CON western And": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "About 2.5 million light-years away in Andromeda, M31 is the largest spiral galaxy in the Local Group and the most distant object easily seen with the unaided eye under dark skies."
+        },
+        {
+          "title": "M 33",
+          "subtitle": "Triangulum Galaxy",
+          "target": "M 33",
+          "target_is_locked": true,
+          "time": "2026-03-23 20:30+00",
+          "fov": 1.6,
+          "flags": {
+            "CON western Tri": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Seen nearly face-on in Triangulum, this spiral galaxy spans roughly 60,000 light-years and glows with active H II star-forming knots."
+        },
+        {
+          "title": "M 45",
+          "subtitle": "The Pleiades",
+          "target": "M 45",
+          "target_is_locked": true,
+          "time": "2026-03-23 20:45+00",
+          "fov": 2.5,
+          "flags": {
+            "CON western Tau": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "The Pleiades in Taurus form a young open cluster of hot blue B-type stars drifting through faint wisps of interstellar reflection dust."
+        },
+        {
+          "title": "M 42",
+          "subtitle": "Orion Nebula",
+          "target": "M 42",
+          "target_is_locked": true,
+          "time": "2026-03-23 21:00+00",
+          "fov": 1.6,
+          "flags": {
+            "CON western Ori": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Hanging at the center of Orion's Sword, M42 is a nearby stellar nursery illuminated by the blazing young Trapezium stars."
+        },
+        {
+          "title": "M 1",
+          "subtitle": "Crab Nebula",
+          "target": "M 1",
+          "target_is_locked": true,
+          "time": "2026-03-23 21:00+00",
+          "fov": 1.0,
+          "flags": {
+            "CON western Tau": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "M1 is the expanding supernova remnant of the bright guest star recorded by astronomers in 1054 CE, powered at its core by a rapidly spinning pulsar."
+        },
+        {
+          "title": "M 44",
+          "subtitle": "Beehive Cluster",
+          "target": "M 44",
+          "target_is_locked": true,
+          "time": "2026-03-23 21:30+00",
+          "fov": 2.5,
+          "flags": {
+            "CON western Cnc": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Praesepe, or the Beehive Cluster, is a wide naked-eye open cluster in Cancer resolved beautifully through binoculars."
+        },
+        {
+          "title": "M 81",
+          "subtitle": "Bode's Galaxy",
+          "target": "M 81",
+          "target_is_locked": true,
+          "time": "2026-03-23 22:30+00",
+          "fov": 1.2,
+          "flags": {
+            "CON western UMa": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "A bright grand-design spiral galaxy roughly 12 million light-years away in Ursa Major, forming an interacting pair with cigar galaxy M82."
+        },
+        {
+          "title": "M 82",
+          "subtitle": "Cigar Galaxy",
+          "target": "M 82",
+          "target_is_locked": true,
+          "time": "2026-03-23 22:45+00",
+          "fov": 1.0,
+          "flags": {
+            "CON western UMa": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Seen edge-on near M81, M82 is a starburst galaxy experiencing rapid star formation triggered by gravitational interaction."
+        },
+        {
+          "title": "M 51",
+          "subtitle": "Whirlpool Galaxy",
+          "target": "M 51",
+          "target_is_locked": true,
+          "time": "2026-03-24 00:00+00",
+          "fov": 1.2,
+          "flags": {
+            "CON western CVn": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "A classic spiral galaxy in Canes Venatici whose prominent arms are tidally sculpted by its companion NGC 5195."
+        },
+        {
+          "title": "M 104",
+          "subtitle": "Sombrero Galaxy",
+          "target": "M 104",
+          "target_is_locked": true,
+          "time": "2026-03-24 00:30+00",
+          "fov": 1.0,
+          "flags": {
+            "CON western Vir": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Positioned near the Virgo-Corvus border, the Sombrero Galaxy displays a bright central bulge bisected by a crisp equatorial dust lane."
+        },
+        {
+          "title": "M 5",
+          "subtitle": "Rose Cluster",
+          "target": "M 5",
+          "target_is_locked": true,
+          "time": "2026-03-24 01:30+00",
+          "fov": 1.0,
+          "flags": {
+            "CON western Ser": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "One of the oldest and richest globular clusters in the Milky Way halo, spanning more than 160 light-years across Serpens Caput."
+        },
+        {
+          "title": "M 13",
+          "subtitle": "Hercules Globular Cluster",
+          "target": "M 13",
+          "target_is_locked": true,
+          "time": "2026-03-24 02:30+00",
+          "fov": 1.0,
+          "flags": {
+            "CON western Her": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Hundreds of thousands of ancient stars pack into a dazzling spherical swarm roughly 22,000 light-years away in Hercules."
+        },
+        {
+          "title": "M 57",
+          "subtitle": "Ring Nebula",
+          "target": "M 57",
+          "target_is_locked": true,
+          "time": "2026-03-24 03:30+00",
+          "fov": 0.4,
+          "flags": {
+            "CON western Lyr": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Nestled between two bright stars of Lyra, this planetary nebula is a glowing shell of gas expelled by an aging Sun-like star."
+        },
+        {
+          "title": "M 27",
+          "subtitle": "Dumbbell Nebula",
+          "target": "M 27",
+          "target_is_locked": true,
+          "time": "2026-03-24 04:00+00",
+          "fov": 0.8,
+          "flags": {
+            "CON western Vul": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "The first planetary nebula ever cataloged, M27 displays a bright double-lobed hourglass shape in Vulpecula."
+        },
+        {
+          "title": "M 16",
+          "subtitle": "Eagle Nebula",
+          "target": "M 16",
+          "target_is_locked": true,
+          "time": "2026-07-15 22:00+00",
+          "fov": 1.4,
+          "flags": {
+            "CON western Ser": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "An active star-forming region in Serpens Cauda housing tall dusty columns of interstellar gas sculpted by ultraviolet starlight."
+        },
+        {
+          "title": "M 17",
+          "subtitle": "Omega Nebula",
+          "target": "M 17",
+          "target_is_locked": true,
+          "time": "2026-07-15 22:30+00",
+          "fov": 1.2,
+          "flags": {
+            "CON western Sgr": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Also known as the Swan or Horseshoe Nebula, M17 is one of the brightest H II emission regions in Sagittarius."
+        },
+        {
+          "title": "M 20",
+          "subtitle": "Trifid Nebula",
+          "target": "M 20",
+          "target_is_locked": true,
+          "time": "2026-07-15 22:45+00",
+          "fov": 1.2,
+          "flags": {
+            "CON western Sgr": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Dark dust lanes divide the Trifid Nebula's glowing pink emission cloud into three lobes beside a pale blue reflection halo."
+        },
+        {
+          "title": "M 8",
+          "subtitle": "Lagoon Nebula",
+          "target": "M 8",
+          "target_is_locked": true,
+          "time": "2026-07-15 23:00+00",
+          "fov": 2.0,
+          "flags": {
+            "CON western Sgr": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Situated near the crowded star clouds of Sagittarius, the Lagoon Nebula combines a glowing hydrogen cloud with an embedded young star cluster."
+        }
+      ],
+      "previewImage": "tours/messier_objects/tour_messier_objects.webp"
+    },
+    {
+      "id": "inuit",
+      "title": "Inuit Astronomy",
+      "category": "skyculture",
+      "starlore": "inuit",
+      "authors": "Star Map Atlas",
+      "license": "CC BY 4.0 (Original guide text); Cover imagery NASA Public Domain",
+      "references": "John MacDonald, The Arctic Sky: Inuit Astronomy, Star Lore, and Legend (1998)",
+      "description": "Discover the seasonal sky lore and navigation asterisms remembered by Inuit Elders of the eastern Canadian Arctic.",
+      "summary": "Across polar winter darkness, stars served Inuit communities as timekeepers marking the return of sunlight, hunting seasons, and traditional stories passed down by elders.",
+      "init_state": {
+        "location": [
+          69.37,
+          -81.8,
+          0
+        ],
+        "time": "2026-02-01 22:00+00",
+        "properties": {
+          "skycultures.current_id": false,
+          "constellations.labels_visible": false,
+          "constellations.images_visible": true,
+          "dsos.visible": false,
+          "landscapes.current_id": "winterfield"
+        }
+      },
+      "preview_state": {
+        "target": "CON inuit 006",
+        "selection": "CON inuit 006",
+        "fov": 80,
+        "flags": {
+          "CON inuit 006": [
+            "SHOW",
+            "SHOW_LABEL"
+          ]
+        }
+      },
+      "cards": [
+        {
+          "title": "Aagjuuk (Two Sunbeams)",
+          "subtitle": "Aagjuuk",
+          "target": "CON inuit 001",
+          "selection": "CON inuit 001",
+          "fov": 18,
+          "flags": {
+            "CON inuit 001": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Formed by Altair and Tarazed in Aquila, Aagjuuk rises over the eastern dawn horizon around the winter solstice, signaling that daylight will soon lengthen."
+        },
+        {
+          "title": "Sivulliik (Two in Front)",
+          "subtitle": "Sivulliik",
+          "target": "CON inuit 007",
+          "selection": "CON inuit 007",
+          "fov": 20,
+          "flags": {
+            "CON inuit 007": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Arcturus": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Muphrid": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Arcturus and Muphrid represent Sivulliik—the leading pair rising ahead of Vega across autumn and winter skies."
+        },
+        {
+          "title": "Kingulliq (The One Behind)",
+          "subtitle": "Kingulliq",
+          "target": "CON inuit 011",
+          "selection": "CON inuit 011",
+          "fov": 12,
+          "flags": {
+            "CON inuit 011": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Vega appears as Kingulliq, trailing after Sivulliik through the long Arctic winter nights."
+        },
+        {
+          "title": "Pituaq (Lamp Stand)",
+          "subtitle": "Pituaq",
+          "target": "CON inuit 005",
+          "selection": "CON inuit 005",
+          "fov": 16,
+          "flags": {
+            "CON inuit 005": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "A compact triangle of stars in Cassiopeia recalled as the three-legged support stand for a stone seal-oil lamp (qulliq)."
+        },
+        {
+          "title": "Quturjuuk (Collarbones)",
+          "subtitle": "Quturjuuk",
+          "target": "CON inuit 003",
+          "selection": "CON inuit 003",
+          "fov": 30,
+          "flags": {
+            "CON inuit 003": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Bright pairs in Auriga and Gemini mirror two collarbones arching high overhead during midwinter."
+        },
+        {
+          "title": "Ullaktut (The Runners)",
+          "subtitle": "Ullaktut",
+          "target": "CON inuit 008",
+          "selection": "CON inuit 008",
+          "fov": 15,
+          "flags": {
+            "CON inuit 008": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "The three stars of Orion's Belt are known as Ullaktut—hunters climbing higher in pursuit of a polar bear across the sky."
+        },
+        {
+          "title": "Nanurjuk (Spirit of the Polar Bear)",
+          "subtitle": "Nanurjuk",
+          "target": "CON inuit 004",
+          "selection": "CON inuit 004",
+          "fov": 22,
+          "flags": {
+            "CON inuit 004": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Orange Aldebaran embodies Nanurjuk surrounded by the dogs (the Hyades cluster) holding the bear at bay."
+        },
+        {
+          "title": "Tukturjuit (The Caribou)",
+          "subtitle": "Tukturjuit",
+          "target": "CON inuit 009",
+          "selection": "CON inuit 009",
+          "fov": 45,
+          "flags": {
+            "CON inuit 009": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "The stars of the Big Dipper trace Tukturjuit, the sky caribou wheeling tirelessly around the northern pole star."
+        }
+      ],
+      "previewImage": "tours/inuit/tour_inuit.webp"
+    },
+    {
+      "id": "planets",
+      "title": "The Planets",
+      "category": "planets",
+      "authors": "Star Map Atlas",
+      "license": "CC BY 4.0 (Original guide text); Cover imagery NASA Public Domain",
+      "references": "NASA Solar System Exploration Fact Sheets",
+      "description": "Tour all eight planets of our Solar System, from sun-scorched Mercury to the distant ice giant Neptune.",
+      "summary": "Orbiting our Sun are four rocky inner worlds and four giant outer planets. This guided tour visits each major planet up close to highlight its orbit, atmosphere, and defining features.",
+      "init_state": {
+        "time": "2026-06-15 21:00+00",
+        "properties": {
+          "core.srt_full_brightness_coef": false
+        }
+      },
+      "preview_state": {
+        "orbit_mode": true,
+        "orbit_mode_target": "NAME Mars"
+      },
+      "cards": [
+        {
+          "title": "Mercury",
+          "target": "Mercury",
+          "fov": 0.004,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Mercury",
+          "text": "The innermost planet completes an orbit around the Sun in just 88 Earth days. Without a substantial atmosphere to trap heat, its heavily cratered terrain swings from scorching daylight highs to frigid nightside lows."
+        },
+        {
+          "title": "Venus",
+          "target": "Venus",
+          "fov": 0.01,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Venus",
+          "text": "Similar in diameter to Earth, Venus is wrapped in thick carbon dioxide and sulfuric acid clouds that trigger a runaway greenhouse effect, making it the hottest planet in the Solar System."
+        },
+        {
+          "title": "Earth",
+          "target": "Earth",
+          "fov": 1,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Earth",
+          "text": "Our home planet orbits in the Sun's temperate zone, preserving liquid water oceans, an oxygen-rich atmosphere, and a protective magnetic field that shields the biosphere."
+        },
+        {
+          "title": "Mars",
+          "target": "Mars",
+          "fov": 0.004,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Mars",
+          "text": "Iron oxide dust paints Mars a rusty red across vast volcanic plateaus like Olympus Mons and deep tectonic chasms like Valles Marineris, while polar ice caps wax and wane with the seasons."
+        },
+        {
+          "title": "Jupiter",
+          "target": "Jupiter",
+          "fov": 0.1,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Jupiter",
+          "text": "Jupiter contains more than twice the mass of all other planets combined. Rapid ten-hour rotation stretches its ammonia clouds into bright zones and dark belts crowned by the Great Red Spot."
+        },
+        {
+          "title": "Saturn",
+          "target": "Saturn",
+          "fov": 0.004,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Saturn",
+          "text": "Encircled by gleaming rings of water ice and rocky debris, Saturn is a hydrogen-helium gas giant accompanied by dozens of moons, including haze-wrapped Titan."
+        },
+        {
+          "title": "Uranus",
+          "target": "Uranus",
+          "fov": 0.004,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Uranus",
+          "text": "Tilted nearly 98 degrees on its side, Uranus rolls along its orbit with extreme forty-two-year polar seasons, tinted pale cyan by atmospheric methane."
+        },
+        {
+          "title": "Neptune",
+          "target": "Neptune",
+          "fov": 0.004,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Neptune",
+          "text": "Thirty times farther from the Sun than Earth, Neptune hosts the fastest planetary winds in the Solar System and a retrograde major moon, Triton."
+        }
+      ],
+      "previewImage": "tours/planets/tour_planets.webp"
+    },
+    {
+      "id": "summer_constellations",
+      "title": "Northern Summer Sky",
+      "category": "constellations",
+      "authors": "Star Map Atlas",
+      "license": "CC BY 4.0 (Original guide text); Cover imagery NASA Public Domain",
+      "references": "IAU Constellation Boundaries & IAU-CSN",
+      "description": "Star-hop across the Northern Hemisphere summer Milky Way using the Summer Triangle as your compass.",
+      "summary": "Warm summer evenings raise the luminous band of the Milky Way high overhead. Follow the bright stars Vega, Deneb, and Altair to map Cygnus, Lyra, Aquila, Scorpius, and the polar bears of the northern sky.",
+      "init_state": {
+        "time": "2026-07-26 21:00+08",
+        "location": [
+          25.0375,
+          121.5625,
+          0.0
+        ],
+        "fov": 90,
+        "properties": {
+          "dsos.visible": false,
+          "constellations.images_visible": false,
+          "constellations.labels_visible": false,
+          "constellations.lines_visible": false
+        }
+      },
+      "preview_state": {
+        "selection": "CON western Cyg",
+        "target": "NAME Deneb",
+        "fov": 70,
+        "geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "MultiLineString",
+            "coordinates": [
+              [
+                "Vega",
+                "Deneb"
+              ],
+              [
+                "Deneb",
+                "Altair"
+              ],
+              [
+                "Altair",
+                "Vega"
+              ]
+            ]
+          },
+          "properties": {}
+        },
+        "flags": {
+          "Vega": [
+            "SHOW",
+            "SHOW_LABEL"
+          ],
+          "Deneb": [
+            "SHOW",
+            "SHOW_LABEL"
+          ],
+          "Altair": [
+            "SHOW",
+            "SHOW_LABEL"
+          ],
+          "CON western Lyr": [
+            "SHOW",
+            "SHOW_LABEL"
+          ],
+          "CON western Cyg": [
+            "SHOW",
+            "SHOW_LABEL"
+          ],
+          "CON western Aql": [
+            "SHOW",
+            "SHOW_LABEL"
+          ]
+        }
+      },
+      "cards": [
+        {
+          "title": "The Big Dipper & Ursa Major",
+          "target": "CON western UMa",
+          "fov": 50,
+          "flags": {
+            "CON western UMa": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Start toward the northwest after twilight: the seven bright stars of the Big Dipper trace the back and tail of Ursa Major, the Great Bear."
+        },
+        {
+          "title": "Pointer Stars to Polaris",
+          "target": "NAME Polaris",
+          "fov": 55,
+          "geojson": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                "Merak",
+                "Dubhe",
+                "Polaris"
+              ]
+            },
+            "properties": {}
+          },
+          "flags": {
+            "Merak": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Dubhe": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Polaris": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "CON western UMi": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Draw an imaginary line from Merak through Dubhe at the outer rim of the Big Dipper's bowl and extend it fivefold to find Polaris, the North Star, at the tip of Ursa Minor."
+        },
+        {
+          "title": "Following the Arc to Arcturus",
+          "target": "NAME Arcturus",
+          "fov": 55,
+          "geojson": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                "Alkaid",
+                "Arcturus"
+              ]
+            },
+            "properties": {}
+          },
+          "flags": {
+            "Arcturus": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "CON western Boo": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Follow the curve of the Big Dipper's handle away from the bowl to land on golden-orange Arcturus, brightest star in Bootes and the northern celestial hemisphere."
+        },
+        {
+          "title": "The Summer Triangle",
+          "target": "NAME Deneb",
+          "fov": 70,
+          "geojson": {
+            "type": "Feature",
+            "geometry": {
+              "type": "MultiLineString",
+              "coordinates": [
+                [
+                  "Vega",
+                  "Deneb"
+                ],
+                [
+                  "Deneb",
+                  "Altair"
+                ],
+                [
+                  "Altair",
+                  "Vega"
+                ]
+              ]
+            },
+            "properties": {}
+          },
+          "flags": {
+            "Vega": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Deneb": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Altair": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "High in the east, three first-magnitude stars—Vega, Deneb, and Altair—form the unmistakable Summer Triangle spanning the glowing Milky Way."
+        },
+        {
+          "title": "Cygnus the Swan",
+          "target": "CON western Cyg",
+          "fov": 40,
+          "flags": {
+            "CON western Cyg": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Deneb": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Deneb marks the tail of Cygnus, also called the Northern Cross, soaring headfirst down the central axis of the Milky Way toward colorful double star Albireo."
+        },
+        {
+          "title": "Lyra & Aquila",
+          "target": "CON western Lyr",
+          "fov": 45,
+          "flags": {
+            "CON western Lyr": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "CON western Aql": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Vega": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Altair": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Brilliant blue-white Vega anchors compact Lyra, while Altair forms the eagle's eye in Aquila flanked by two guard stars."
+        },
+        {
+          "title": "Scorpius & Sagittarius",
+          "target": "CON western Sco",
+          "fov": 55,
+          "flags": {
+            "CON western Sco": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "CON western Sgr": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Antares": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Low in the south curves the fishhook of Scorpius with red supergiant Antares at its heart, pointing east toward Sagittarius and the Milky Way core."
+        }
+      ],
+      "previewImage": "tours/summer_constellations/tour_summer_constellations.webp"
+    },
+    {
+      "id": "winter_constellations",
+      "title": "Northern Winter Sky",
+      "category": "constellations",
+      "authors": "Star Map Atlas",
+      "license": "CC BY 4.0 (Original guide text); Cover imagery NASA Public Domain",
+      "references": "IAU Constellation Boundaries & IAU-CSN",
+      "description": "Trace the Winter Hexagon and brightest naked-eye stars starting from Orion's three-star Belt.",
+      "summary": "Winter skies showcase the highest concentration of first-magnitude stars anywhere overhead. Using Orion's unmistakable Belt as an anchor, step outward to Taurus, Auriga, Gemini, Canis Minor, and Canis Major.",
+      "init_state": {
+        "time": "2026-01-20 22:00+08",
+        "location": [
+          25.0375,
+          121.5625,
+          0.0
+        ],
+        "fov": 65,
+        "properties": {
+          "dsos.visible": false,
+          "constellations.images_visible": false,
+          "constellations.labels_visible": false,
+          "constellations.lines_visible": false
+        }
+      },
+      "preview_state": {
+        "target": "CON western Ori",
+        "fov": 60,
+        "flags": {
+          "CON western Ori": [
+            "SHOW",
+            "SHOW_LABEL"
+          ],
+          "NAME Rigel": [
+            "SHOW",
+            "SHOW_LABEL"
+          ],
+          "NAME Betelgeuse": [
+            "SHOW",
+            "SHOW_LABEL"
+          ]
+        }
+      },
+      "cards": [
+        {
+          "title": "Orion the Hunter",
+          "target": "CON western Ori",
+          "fov": 40,
+          "flags": {
+            "CON western Ori": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "NAME Betelgeuse": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "NAME Rigel": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Three tightly spaced stars—Alnitak, Alnilam, and Mintaka—create Orion's Belt, framed by warm reddish Betelgeuse above and blue-white Rigel below."
+        },
+        {
+          "title": "Taurus & the Pleiades",
+          "target": "CON western Tau",
+          "fov": 50,
+          "geojson": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                "Mintaka",
+                "Aldebaran"
+              ]
+            },
+            "properties": {}
+          },
+          "flags": {
+            "CON western Tau": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "NAME Aldebaran": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "M 45": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Extend Orion's Belt northwest past orange Aldebaran and the V-shaped Hyades cluster until you reach the sparkling Pleiades."
+        },
+        {
+          "title": "Gemini the Twins",
+          "target": "CON western Gem",
+          "fov": 38,
+          "flags": {
+            "CON western Gem": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "NAME Castor": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "NAME Pollux": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Follow a line from Rigel through Betelgeuse northeast into Gemini, topped by bright sibling stars Castor and Pollux."
+        },
+        {
+          "title": "Auriga & Capella",
+          "target": "CON western Aur",
+          "fov": 42,
+          "flags": {
+            "CON western Aur": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "NAME Capella": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "High overhead above Taurus sits a crisp five-sided ring anchored by golden Capella, sixth brightest star in Earth's night sky."
+        },
+        {
+          "title": "Sirius & Canis Major",
+          "target": "NAME Sirius",
+          "fov": 40,
+          "geojson": {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                "Alnitak",
+                "Sirius"
+              ]
+            },
+            "properties": {}
+          },
+          "flags": {
+            "CON western CMa": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "NAME Sirius": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Trace Orion's Belt southeast to strike Sirius in Canis Major—the brightest star in the entire night sky."
+        },
+        {
+          "title": "The Winter Triangle",
+          "target": "NAME Procyon",
+          "fov": 60,
+          "geojson": {
+            "type": "Feature",
+            "geometry": {
+              "type": "MultiLineString",
+              "coordinates": [
+                [
+                  "Betelgeuse",
+                  "Sirius"
+                ],
+                [
+                  "Sirius",
+                  "Procyon"
+                ],
+                [
+                  "Procyon",
+                  "Betelgeuse"
+                ]
+              ]
+            },
+            "properties": {}
+          },
+          "flags": {
+            "CON western CMi": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Betelgeuse": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Sirius": [
+              "SHOW",
+              "SHOW_LABEL"
+            ],
+            "Procyon": [
+              "SHOW",
+              "SHOW_LABEL"
+            ]
+          },
+          "text": "Complete the crisp equilateral Winter Triangle by linking Betelgeuse and Sirius to Procyon in Canis Minor."
+        }
+      ],
+      "previewImage": "tours/winter_constellations/tour_winter_constellations.webp"
+    },
+    {
+      "id": "moons",
+      "title": "Moons of the Solar System",
+      "category": "planets",
+      "authors": "Star Map Atlas",
+      "license": "CC BY 4.0 (Original guide text); Cover imagery NASA Public Domain",
+      "references": "NASA/JPL Solar System Dynamics",
+      "description": "Visit remarkable natural satellites across the Solar System, from Earth's Moon to icy ocean worlds.",
+      "summary": "Beyond Earth's familiar Moon lie captured asteroids, volcanically active worlds heated by tidal flexing, methane-lake landscapes, and subsurface saltwater oceans.",
+      "init_state": {
+        "time": "2026-06-15 21:00+00",
+        "fov": 20,
+        "properties": {
+          "core.srt_full_brightness_coef": false
+        }
+      },
+      "preview_state": {
+        "orbit_mode": true,
+        "orbit_mode_target": "NAME Io"
+      },
+      "cards": [
+        {
+          "title": "Earth's Moon",
+          "subtitle": "(Earth)",
+          "target": "Moon",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Moon",
+          "text": "Formed early in Solar System history, Earth's Moon stabilizes our planet's axial tilt, drives ocean tides, and preserves ancient basaltic maria alongside bright highland craters."
+        },
+        {
+          "title": "Phobos",
+          "subtitle": "(Mars)",
+          "target": "Mars",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Phobos",
+          "text": "The larger and closer of Mars's two small moons races across the Martian sky twice a day and shows grooves carved near Stickney Crater."
+        },
+        {
+          "title": "Deimos",
+          "subtitle": "(Mars)",
+          "target": "Mars",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Deimos",
+          "text": "Tiny, regolith-smoothed Deimos orbits far outside Phobos and gradually spirals outward from Mars over geological timescales."
+        },
+        {
+          "title": "Io",
+          "subtitle": "(Jupiter)",
+          "target": "Jupiter",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Io",
+          "text": "Locked in orbital resonance with Europa and Ganymede, Io experiences intense tidal heating that fuels hundreds of active sulfur-rich volcanoes."
+        },
+        {
+          "title": "Europa",
+          "subtitle": "(Jupiter)",
+          "target": "Jupiter",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Europa",
+          "text": "Europa's bright water-ice shell is criss-crossed by reddish fractures above what planetary scientists conclude is a global liquid saltwater ocean."
+        },
+        {
+          "title": "Ganymede",
+          "subtitle": "(Jupiter)",
+          "target": "Jupiter",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Ganymede",
+          "text": "Larger than the planet Mercury, Ganymede is the Solar System's biggest satellite and the only moon known to generate its own internal magnetic field."
+        },
+        {
+          "title": "Callisto",
+          "subtitle": "(Jupiter)",
+          "target": "Jupiter",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Callisto",
+          "text": "Orbiting beyond Jupiter's fiercest radiation belts, Callisto displays one of the oldest, most heavily cratered surfaces in the Solar System."
+        },
+        {
+          "title": "Titan",
+          "subtitle": "(Saturn)",
+          "target": "Saturn",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Titan",
+          "text": "Shrouded in golden nitrogen-methane smog, Titan is the only moon with a dense atmosphere and stable lakes and rivers of liquid hydrocarbons."
+        },
+        {
+          "title": "Enceladus",
+          "subtitle": "(Saturn)",
+          "target": "Saturn",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Enceladus",
+          "text": "Bright icy plumes erupt from south-polar fissures on Enceladus, spraying water vapor and organic compounds directly into Saturn's E ring."
+        },
+        {
+          "title": "Triton",
+          "subtitle": "(Neptune)",
+          "target": "Neptune",
+          "fov": 10,
+          "orbit_mode": true,
+          "orbit_mode_target": "NAME Triton",
+          "text": "Orbiting backward around Neptune, Triton is thought to be a captured Kuiper Belt object featuring nitrogen-ice geysers and cantaloupe-textured terrain."
+        }
+      ],
+      "previewImage": "tours/moons/tour_moons.webp"
+    }
+  ]
+}
